@@ -1,6 +1,6 @@
 # UBC Through Time
 
-[Open the atlas on a web server](./index.html) · [Walk in 3D](./walk.html) · GEOS 472, Exploratory Lab 3, Option 2
+https://nebulaorange.github.io/UBCV-Visualization/ · GEOS 472, Exploratory Lab 3, Option 2
 
 Which parts of UBC Vancouver grew together, and which bring different generations of campus architecture into contact? The map links construction year, current recorded use, proximity and building form. A structure can be one wing of a larger complex. The 754 records therefore represent fewer than 754 distinct destinations.
 
