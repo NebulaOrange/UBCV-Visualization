@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Campus Walk · UBC Through Time</title>
+<link rel="stylesheet" href="src/style.css">
+<script type="importmap">{"imports":{"three":"./src/three.js"}}</script></head>
+<body>
+<main id="scene"></main>
+<header><a href="./index.html">← &nbsp; Atlas</a><span>UBC &nbsp; / &nbsp; CAMPUS WALK</span></header>
+<div id="compass"></div>
+<div id="tools"><button id="pace" title="Change walking speed">Walk · 2.5 m/s</button><button id="light">☀ &nbsp; Afternoon</button><button id="view">V &nbsp; View</button><button id="phoneBtn">M &nbsp; Phone</button></div>
+<button id="street" title="Locate this road on the phone"></button><div id="signs"></div><button hidden id="inspectBtn"></button><div id="pin"></div>
+<section id="mission"><small id="chapter"></small><h1 id="stop"></h1><div id="distance"></div><div id="progress"></div></section>
+<button id="radar" aria-label="Open phone map"><canvas width="360" height="360" id="mini"></canvas><b>N</b></button>
+<div id="hint">WASD &nbsp; Walk &nbsp; • &nbsp; Shift &nbsp; Run &nbsp; • &nbsp; Drag &nbsp; Look &nbsp; • &nbsp; Space &nbsp; Jump &nbsp; • &nbsp; M &nbsp; Map</div>
+<div id="toast" hidden></div>
+<dialog id="card"><button class="close">×</button><small id="stamp"></small><h2 id="place"></h2><p id="facts"></p><p id="story"></p><button id="next" class="green">Continue</button></dialog>
+<dialog id="phone">
+<div id="screen"><div class="row"><small>UBC &nbsp; / &nbsp; FIELD MAP</small><button class="close">×</button></div>
+<div id="roadName"></div><div id="where"></div>
+<div id="mapbox"><canvas id="gps" width="760" height="690"></canvas><b>N ↑</b><div id="zoom"><button id="plus">+</button><button id="minus">−</button><button id="centre">◎</button></div></div>
+<div class="legend"><span>🔵 You</span><span>🟠 Goal</span><span>● Tour stops</span></div>
+<div style="font-size:11px;margin-bottom:9px">Gold dots suggest a walk. Dashes show direction only.</div><input type="search" autocomplete="off" id="search" placeholder="Find a building or code" aria-label="Search buildings">
+<div id="results"></div>
+<div id="dest"></div>
+<div class="row"><button id="guide" class="green">Guide me</button><button id="jump">Travel here</button></div>
+<button id="resume">Resume six-stop tour</button><div style="font-size:10px;text-align:center;line-height:1.4">UBC Campus + Community Planning · Mapzen terrain<br>Contains information licensed under the Open Government Licence – Canada</div></div></dialog>
+<div id="loading"><small>UBC &nbsp; / &nbsp; VANCOUVER</small><h2>Preparing your walk…</h2><a href="./index.html">Back to atlas</a></div>
+<script type="module" src="src/main.js"></script></body></html>

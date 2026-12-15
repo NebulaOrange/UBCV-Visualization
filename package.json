@@ -1,0 +1,9 @@
+{
+  "name": "ubc-virtual-campus",
+  "version": "0.6.0",
+  "private": true,
+  "description": "A walkable 3D geographical exploration of UBC Vancouver campus using UBC geospatial data",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  }
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UBC Through Time · Vancouver Campus Atlas</title><link rel="stylesheet" href="src/atlas.css"></head>
+<body>
+<canvas id="map" aria-label="North-up map of UBC Vancouver. Search for a structure or drag to pan."></canvas>
+<aside>
+<header><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12 20 3 38 12 20 21Z M2 20 20 29 38 20 M2 28 20 37 38 28"/></svg>VANCOUVER<br>CAMPUS ATLAS<button id="fold" aria-label="Toggle panel">−</button></header>
+<section>
+<h1>UBC <em>Through Time</em></h1>
+<p>Explore a century of construction, one campus structure at a time.</p>
+<input type="search" id="search" placeholder="Search by name or building code" aria-label="Find a structure" autocomplete="off"><div id="results"></div>
+<div class="tabs"><button id="era" class="on">Built year</button><button id="usage">Building use</button></div>
+<div id="legend"></div>
+<div id="feature"><small>EXPLORE THE MAP</small><h2>Select a rooftop</h2><p>See what was built nearby within 150 m, then step into the 3D campus.</p></div>
+<a id="walk" href="walk.html">Start campus tour <span>↗︎</span></a>
+<footer>UBC Campus + Community Planning<br>Terrain · Mapzen · OGL Canada<br>GEOS 472 &nbsp; / &nbsp; Exploratory Lab 3</footer>
+</section></aside>
+<nav><b>N<br>▲</b><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="reset" title="Reset view" aria-label="Reset view">⌂</button><button id="labels" title="Toggle names" aria-label="Toggle names">Aa</button></nav>
+<div id="scale"></div><div id="tip"></div>
+<article><div class="row"><button id="play" aria-label="Play or pause timeline">▶︎</button><div><small>BUILT BY</small><strong id="date">2023</strong></div><div id="graph"><div id="bars"></div><input id="year" type="range" min="1911" max="2023" value="2023" aria-label="Built by year"><div class="row"><span>1911</span> <span>1940</span><span>1970</span><span>2000</span><span>2023</span></div></div></div>
+<div id="count">Loading UBC records…</div></article>
+<script type="module" src="src/atlas.js"></script></body></html>
